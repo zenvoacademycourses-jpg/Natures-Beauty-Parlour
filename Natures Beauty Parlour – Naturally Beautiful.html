@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Natures Beauty Parlour – Naturally Beautiful</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf8f3;--surface:#fff;--ink:#23312a;--muted:#5f6f66;--green:#3f7a55;--green2:#2c5a3f;--sage:#e4efe6;--rose:#e8a5a5;--gold:#c9a24b;--shadow:0 12px 34px rgba(44,90,63,.14);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#121a15;--surface:#1b261f;--ink:#eef3ee;--muted:#a9b8ad;--green:#6fb487;--green2:#8fd0a6;--sage:#1f2d24;--shadow:0 12px 34px rgba(0,0,0,.4)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#121a15;--surface:#1b261f;--ink:#eef3ee;--muted:#a9b8ad;--green:#6fb487;--green2:#8fd0a6;--sage:#1f2d24;--shadow:0 12px 34px rgba(0,0,0,.4)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--ink);font-family:Poppins,system-ui,sans-serif;line-height:1.65;overflow-x:hidden}
+h1,h2,h3,.logo{font-family:'Playfair Display',Georgia,serif}
+a{color:inherit;text-decoration:none}
+section{padding:84px 6%;position:relative}
+.wrap{max-width:1100px;margin:auto}
+.tag{color:var(--gold);letter-spacing:.2em;text-transform:uppercase;font-size:.78rem;font-weight:600}
+h2{font-size:clamp(1.8rem,4vw,2.7rem);margin:6px 0 14px;color:var(--green2)}
+.center{text-align:center}
+.sub{color:var(--muted);max-width:560px;margin:0 auto 40px}
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:calc(12px + env(safe-area-inset-top,0px)) 6% 12px;transition:.3s}
+nav.sc{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);box-shadow:0 2px 20px rgba(0,0,0,.08)}
+.logo{font-size:1.4rem;font-weight:700;color:var(--green2);display:flex;align-items:center;gap:8px}
+.logo i{font-style:normal;display:inline-block;animation:sway 3s ease-in-out infinite;transform-origin:bottom}
+nav ul{display:flex;gap:26px;list-style:none;padding:0}
+nav ul a{font-size:.9rem;font-weight:500;position:relative}
+nav ul a:after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:2px;background:var(--gold);transition:.3s}
+nav ul a:hover:after{width:100%}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--green),var(--green2));color:#fff;padding:13px 28px;border-radius:50px;font-weight:500;border:0;cursor:pointer;font:500 .95rem Poppins,sans-serif;box-shadow:var(--shadow);position:relative;overflow:hidden;transition:transform .3s}
+.btn:hover{transform:translateY(-3px) scale(1.03)}
+.btn:before{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:shine 3.2s infinite}
+.btn.ghost{background:transparent;color:var(--green2);border:2px solid var(--green);box-shadow:none}
+.btn.ghost:before{display:none}
+.bg{display:none;width:44px;height:44px;border-radius:12px;border:0;background:var(--sage);cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.bg span{width:22px;height:2.5px;background:var(--green2);border-radius:3px;transition:.3s}
+.bg.o span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.bg.o span:nth-child(2){opacity:0}
+.bg.o span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+.mm{display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:var(--bg);z-index:45;flex-direction:column;justify-content:center;align-items:center;gap:26px;opacity:0;pointer-events:none;transform:translateY(-20px);transition:.4s}
+.mm.o{opacity:1;pointer-events:auto;transform:none}
+.mm a:not(.btn){font:600 1.7rem 'Playfair Display',serif;color:var(--green2)}
+@media(max-width:760px){nav ul,nav>.btn{display:none}.bg{display:flex}.mm{display:flex}.logo{font-size:1.1rem;white-space:nowrap}nav{background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);box-shadow:0 2px 14px rgba(0,0,0,.08);padding-top:calc(8px + env(safe-area-inset-top,0px));padding-bottom:8px}section{padding:64px 5%}#home{min-height:100svh;padding-top:96px}.pkg.hot{transform:none}.rev{min-height:230px}.fm{padding:22px}.chip{font-size:.72rem}}
+/* hero */
+#home{min-height:100vh;display:flex;align-items:center;background:radial-gradient(circle at 80% 20%,#f6d9d6 0,transparent 45%),radial-gradient(circle at 10% 80%,#cfe6d5 0,transparent 50%),var(--bg);overflow:hidden}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #home{background:radial-gradient(circle at 80% 20%,#3a2a2d 0,transparent 45%),radial-gradient(circle at 10% 80%,#1d3a29 0,transparent 50%),var(--bg)}}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;max-width:1100px;margin:auto;position:relative;z-index:2}
+.hero h1{font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.1;color:var(--green2)}
+.hero h1 span{background:linear-gradient(90deg,var(--gold),var(--rose));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);margin:18px 0 30px;max-width:480px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.orb{position:relative;aspect-ratio:1;max-width:400px;margin:auto;width:100%}
+.orb .ring{position:absolute;inset:0;border-radius:50%;border:2px dashed var(--gold);animation:spin 30s linear infinite}
+.orb .core{position:absolute;inset:12%;border-radius:50%;background:linear-gradient(135deg,var(--rose),var(--green));display:grid;place-items:center;font-size:7rem;box-shadow:var(--shadow);animation:float 5s ease-in-out infinite}
+.orb .chip{position:absolute;background:var(--surface);padding:8px 14px;border-radius:30px;font-size:.8rem;font-weight:500;box-shadow:var(--shadow);animation:float 4s ease-in-out infinite}
+.chip.a{top:6%;left:-4%}.chip.b{bottom:12%;right:-6%;animation-delay:1s}.chip.c{bottom:-2%;left:10%;animation-delay:2s}
+@media(max-width:800px){.hero{grid-template-columns:1fr;text-align:center}.hero p{margin-inline:auto}.hero .cta{justify-content:center}.orb{max-width:260px}}
+.leaf{position:absolute;top:-40px;font-size:1.6rem;opacity:.7;animation:fall linear infinite;z-index:1;pointer-events:none}
+/* marquee */
+.marq{background:var(--green2);color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0}
+.marq div{display:inline-block;animation:marq 28s linear infinite;font-weight:500;letter-spacing:.08em}
+.marq span{margin:0 26px}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.stat{background:var(--sage);border-radius:22px;padding:28px;text-align:center;transition:.4s}
+.stat:hover{transform:translateY(-8px) rotate(-1deg);box-shadow:var(--shadow)}
+.stat b{font:700 2.4rem 'Playfair Display',serif;color:var(--green2);display:block}
+.about p{color:var(--muted);margin-bottom:16px}
+.ticks{list-style:none;padding:0;display:grid;gap:8px;margin-bottom:24px}
+.ticks li:before{content:"🌿 "}
+@media(max-width:800px){.about{grid-template-columns:1fr}}
+/* services */
+#services{background:var(--sage)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.card{background:var(--surface);border-radius:24px;padding:32px 26px;box-shadow:0 4px 18px rgba(0,0,0,.05);transition:transform .4s,box-shadow .4s;position:relative;overflow:hidden}
+.card:before{content:"";position:absolute;inset:auto 0 0 0;height:4px;background:linear-gradient(90deg,var(--green),var(--gold),var(--rose));transform:scaleX(0);transform-origin:left;transition:.5s}
+.card:hover{transform:translateY(-10px);box-shadow:var(--shadow)}
+.card:hover:before{transform:scaleX(1)}
+.card .ic{font-size:2.4rem;display:inline-block;margin-bottom:10px;transition:.5s}
+.card:hover .ic{transform:scale(1.25) rotate(10deg)}
+.card h3{font-size:1.25rem;margin-bottom:6px;color:var(--green2)}
+.card p{color:var(--muted);font-size:.92rem}
+.card .pr{margin-top:12px;color:var(--gold);font-weight:600;font-size:.9rem}
+/* packages */
+.pk{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;align-items:stretch}
+.pkg{border:2px solid var(--sage);border-radius:26px;padding:34px 28px;background:var(--surface);transition:.4s;text-align:center}
+.pkg:hover{border-color:var(--gold);transform:translateY(-8px)}
+.pkg.hot{background:linear-gradient(160deg,var(--green),var(--green2));color:#fff;border:0;box-shadow:var(--shadow);transform:scale(1.04)}
+.pkg h3{font-size:1.4rem}
+.pkg ul{list-style:none;padding:0;margin:16px 0 22px;display:grid;gap:8px;font-size:.92rem}
+.pkg ul li:before{content:"✓ ";color:var(--gold);font-weight:700}
+.pkg.hot .btn{background:#fff;color:var(--green2)}
+.pkg.hot .btn:before{display:none}
+/* testimonials */
+#reviews{background:var(--sage)}
+.rev{max-width:640px;margin:auto;position:relative;min-height:190px}
+.rv{position:absolute;inset:0;opacity:0;transform:translateX(30px);transition:.7s;background:var(--surface);border-radius:24px;padding:30px;box-shadow:var(--shadow)}
+.rv.on{opacity:1;transform:none}
+.rv .st{color:var(--gold);letter-spacing:3px}
+.rv p{margin:10px 0;font-style:italic}
+.rv b{color:var(--green2)}
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.info div{display:flex;gap:14px;margin-bottom:20px;align-items:flex-start}
+.info span.i{width:46px;height:46px;border-radius:50%;background:var(--sage);display:grid;place-items:center;font-size:1.2rem;flex:none}
+.info small{color:var(--muted)}
+.fm{background:var(--surface);padding:30px;border-radius:24px;box-shadow:var(--shadow);display:grid;gap:14px}
+.fm input,.fm select,.fm textarea{width:100%;padding:13px 16px;border-radius:14px;border:1.5px solid var(--sage);background:var(--bg);color:var(--ink);font:400 .95rem Poppins,sans-serif;transition:.3s}
+.fm input:focus,.fm select:focus,.fm textarea:focus{outline:0;border-color:var(--green);box-shadow:0 0 0 4px color-mix(in srgb,var(--green) 20%,transparent)}
+.ok{display:none;text-align:center;padding:20px;color:var(--green2);font-weight:500}
+@media(max-width:800px){.contact{grid-template-columns:1fr}}
+footer{background:var(--green2);color:#e8f2ea;text-align:center;padding:36px 6% calc(36px + env(safe-area-inset-bottom,0px))}
+footer .logo{color:#fff;justify-content:center;margin-bottom:6px}
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));width:56px;height:56px;border-radius:50%;background:#25a35a;color:#fff;display:grid;place-items:center;font-size:1.6rem;z-index:60;box-shadow:0 6px 20px rgba(0,0,0,.3);animation:pulse 2s infinite}
+#bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--green),var(--gold),var(--rose));width:0;z-index:70}
+/* reveal */
+.rv-up{opacity:0;transform:translateY(40px);transition:opacity .8s,transform .8s}
+.rv-up.in{opacity:1;transform:none}
+@keyframes float{50%{transform:translateY(-16px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes sway{50%{transform:rotate(14deg)}}
+@keyframes shine{to{left:140%}}
+@keyframes marq{to{transform:translateX(-50%)}}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,163,90,.6)}100%{box-shadow:0 0 0 20px rgba(37,163,90,0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv-up{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<nav id="nav">
+  <a href="#home" class="logo"><i>🌿</i> Natures Beauty Parlour</a>
+  <ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#packages">Packages</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#contact">Contact</a></li></ul>
+  <a href="#contact" class="btn" style="padding:10px 22px">Book Now</a>
+  <button class="bg" id="bg" type="button" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mm" id="mm"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#packages">Packages</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a><a href="#contact" class="btn">Book Now</a></div>
+
+<section id="home">
+  <div class="hero">
+    <div>
+      <p class="tag">Natural • Gentle • Radiant</p>
+      <h1>Let Your <span>Natural Beauty</span> Bloom</h1>
+      <p>Expert hair, skin, bridal and spa care using gentle, nature-inspired products – so you leave feeling refreshed, confident and glowing.</p>
+      <div class="cta"><a href="#contact" class="btn">Book Appointment</a><a href="#services" class="btn ghost">Our Services</a></div>
+    </div>
+    <div class="orb"><div class="ring"></div><div class="core">🌸</div>
+      <div class="chip a">✨ Herbal Facials</div><div class="chip b">💄 Bridal Makeup</div><div class="chip c">💆 Spa & Care</div></div>
+  </div>
+</section>
+
+<div class="marq"><div id="mq"></div></div>
+
+<section id="about"><div class="wrap about">
+  <div class="rv-up">
+    <p class="tag">About Us</p><h2>Beauty That Begins With Nature</h2>
+    <p>At Natures Beauty Parlour, we believe true beauty comes from healthy skin and hair. Our trained stylists blend modern techniques with gentle, nature-inspired products to give you a safe, relaxing and beautiful experience.</p>
+    <ul class="ticks"><li>Skilled, experienced beauticians</li><li>Hygienic, calm and comfortable salon</li><li>Quality, skin-friendly products</li></ul>
+    <a href="#contact" class="btn">Meet Us</a>
+  </div>
+  <div class="stats rv-up">
+    <div class="stat"><b data-n="5000">0</b>Happy Clients</div>
+    <div class="stat"><b data-n="12">0</b>Years Experience</div>
+    <div class="stat"><b data-n="40">0</b>Beauty Services</div>
+    <div class="stat"><b data-n="500">0</b>Brides Styled</div>
+  </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <div class="center rv-up"><p class="tag">What We Offer</p><h2>Our Signature Services</h2><p class="sub">Everything you need to look and feel your best, under one roof.</p></div>
+  <div class="grid" id="sg"></div>
+</div></section>
+
+<section id="packages"><div class="wrap">
+  <div class="center rv-up"><p class="tag">Packages</p><h2>Pamper Yourself</h2><p class="sub">Popular combinations at special prices. Ask us for today's rates.</p></div>
+  <div class="pk">
+    <div class="pkg rv-up"><h3>Glow Basic</h3><ul><li>Herbal Facial</li><li>Threading</li><li>Hair Wash & Style</li></ul><a href="#contact" class="btn ghost">Choose</a></div>
+    <div class="pkg hot rv-up"><h3>Bridal Bloom ★</h3><ul><li>Bridal Makeup & Hair</li><li>Pre-Bridal Skin Care</li><li>Manicure & Pedicure</li><li>Saree Draping</li></ul><a href="#contact" class="btn">Choose</a></div>
+    <div class="pkg rv-up"><h3>Relax & Renew</h3><ul><li>Head & Body Massage</li><li>De-Tan Treatment</li><li>Hair Spa</li></ul><a href="#contact" class="btn ghost">Choose</a></div>
+  </div>
+</div></section>
+
+<section id="reviews"><div class="wrap center">
+  <div class="rv-up"><p class="tag">Testimonials</p><h2>Loved By Our Clients</h2></div>
+  <div class="rev" id="rev">
+    <div class="rv on"><div class="st">★★★★★</div><p>"Best bridal makeup! Natural look and it lasted all day. Everyone loved it."</p><b>– Priya R.</b></div>
+    <div class="rv"><div class="st">★★★★★</div><p>"The herbal facial made my skin glow. Very clean and friendly staff."</p><b>– Meena S.</b></div>
+    <div class="rv"><div class="st">★★★★★</div><p>"Great haircut and hair spa. I always come back here."</p><b>– Anitha K.</b></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="center rv-up"><p class="tag">Visit Us</p><h2>Book Your Appointment</h2><p class="sub">Tell us what you need and we will confirm your slot.</p></div>
+  <div class="contact">
+    <div class="info rv-up">
+      <div><span class="i">📍</span><p><b>Address</b><br><small>Your shop address here</small></p></div>
+      <div><span class="i">📞</span><p><b>Phone</b><br><small>+91 00000 00000</small></p></div>
+      <div><span class="i">🕘</span><p><b>Hours</b><br><small>Mon – Sun: 9:00 AM – 8:00 PM</small></p></div>
+      <div><span class="i">📷</span><p><b>Follow Us</b><br><small>@naturesbeautyparlour</small></p></div>
+    </div>
+    <div class="fm rv-up" id="fm">
+      <input id="n" placeholder="Your Name"><input id="p" placeholder="Phone Number" inputmode="tel">
+      <select id="s"><option>Facial</option><option>Hair Care</option><option>Bridal Makeup</option><option>Spa & Massage</option><option>Nails</option><option>Other</option></select>
+      <input id="d" type="date"><textarea id="m" rows="3" placeholder="Message (optional)"></textarea>
+      <button class="btn" id="go" type="button">Request Appointment</button>
+      <div class="ok" id="ok">🌸 Thank you! We will call you shortly to confirm.</div>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="logo">🌿 Natures Beauty Parlour</div><p>Naturally Beautiful, Naturally You.</p><p style="opacity:.7;font-size:.85rem;margin-top:10px">© 2026 Natures Beauty Parlour. All rights reserved.</p></footer>
+<a class="wa" href="#contact" aria-label="Book">💬</a>
+
+<script>
+var S=[["💆‍♀️","Facials & Skin Care","Herbal and glow facials, cleanups, de-tan and anti-acne care.","Ask for price"],["💇‍♀️","Hair Styling","Cuts, colour, smoothing, keratin and styling for every occasion.","Ask for price"],["👰","Bridal Makeup","Complete bridal looks, HD & airbrush makeup, hair and draping.","Ask for price"],["💅","Manicure & Pedicure","Relaxing hand and foot care with nail art and polish.","Ask for price"],["🧖‍♀️","Hair & Body Spa","Deep nourishing hair spa and relaxing head & body massage.","Ask for price"],["🪡","Threading & Waxing","Quick, clean and gentle hair removal with skin-safe products.","Ask for price"]];
+var g=document.getElementById('sg');
+S.forEach(function(s,i){var d=document.createElement('div');d.className='card rv-up';d.style.transitionDelay=(i*80)+'ms';d.innerHTML='<div class="ic">'+s[0]+'</div><h3>'+s[1]+'</h3><p>'+s[2]+'</p><div class="pr">'+s[3]+'</div>';g.appendChild(d)});
+var mq=document.getElementById('mq'),t='';
+for(var k=0;k<2;k++)['🌿 Herbal Facials','💄 Bridal Makeup','💇‍♀️ Hair Styling','💅 Nail Care','🌸 Spa & Massage','✨ Skin Glow'].forEach(function(x){t+='<span>'+x+'</span>'});
+mq.innerHTML=t+t;
+var hero=document.getElementById('home'),L=['🍃','🌿','🌸','🍀'];
+for(var i=0;i<14;i++){var l=document.createElement('div');l.className='leaf';l.textContent=L[i%4];l.style.left=(Math.random()*100)+'%';l.style.fontSize=(1+Math.random()*1.2)+'rem';l.style.animationDuration=(9+Math.random()*10)+'s';l.style.animationDelay=(-Math.random()*15)+'s';hero.appendChild(l)}
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');x.target.querySelectorAll&&x.target.querySelectorAll('[data-n]').forEach(count);io.unobserve(x.target)}})},{threshold:.15});
+document.querySelectorAll('.rv-up').forEach(function(e){io.observe(e)});
+function count(el){var n=+el.dataset.n,c=0,st=n/60;var iv=setInterval(function(){c+=st;if(c>=n){c=n;clearInterval(iv)}el.textContent=Math.floor(c).toLocaleString()+'+'},25)}
+var nav=document.getElementById('nav'),bar=document.getElementById('bar');
+var bg=document.getElementById('bg'),mm=document.getElementById('mm');
+function tg(o){bg.classList.toggle('o',o);mm.classList.toggle('o',o);document.body.style.overflow=o?'hidden':''}
+bg.onclick=function(){tg(!mm.classList.contains('o'))};
+mm.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){tg(false)})});
+addEventListener('scroll',function(){nav.classList.toggle('sc',scrollY>40);var h=document.documentElement;bar.style.width=(scrollY/(h.scrollHeight-innerHeight)*100)+'%'});
+var rs=document.querySelectorAll('.rv'),ri=0;
+setInterval(function(){rs[ri].classList.remove('on');ri=(ri+1)%rs.length;rs[ri].classList.add('on')},4500);
+document.getElementById('go').onclick=function(){var n=document.getElementById('n').value.trim(),p=document.getElementById('p').value.trim();if(!n||!p){alert&&0;document.getElementById('ok').style.display='block';document.getElementById('ok').textContent='Please enter your name and phone number.';return}document.getElementById('ok').style.display='block';document.getElementById('ok').textContent='🌸 Thank you, '+n+'! We will call you shortly to confirm.'};
+</script>
+</body>
+</html>
